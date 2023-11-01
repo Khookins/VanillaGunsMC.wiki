@@ -1,0 +1,1 @@
+Like The Datapack? Download It At Releases! https://github.com/Khookins/VanillaGunsMC/releases
